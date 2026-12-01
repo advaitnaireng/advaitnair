@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="Advait Nair's engineering portfolio. Mechanical design, materials, and computational analysis at The University of Texas at Austin.">
+  <title>Advait Nair · Engineering Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="wordmark" href="#main" aria-label="Advait Nair, home">Advait Nair<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="assets/Advait_Nair_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </nav>
+      <a class="nav-contact" href="mailto:advaitnair.work@gmail.com">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">UT Austin · Engineering · Class of 2030</p>
+        <h1 id="intro-title">Advait Nair<span>.</span></h1>
+        <p class="hero-subtitle">Mechanical design · Materials · Computation</p>
+        <p class="intro">I'm Advait, a first-year Civil Engineering student building a path toward Mechanical Engineering.</p>
+        <p class="hero-note">I explore how parts fit, carry load, and work together through CAD, materials, and computational analysis.</p>
+        <div class="button-row">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="text-link" href="assets/Advait_Nair_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <button class="image-button" type="button" data-image="assets/advait-workshop.webp" data-caption="At the Longhorn Racing Electric workshop" aria-label="Enlarge photo of Advait at the Longhorn Racing workshop">
+          <img src="assets/advait-workshop.webp" width="1575" height="2100" alt="Advait beside the chassis fixture table at the Longhorn Racing Electric workshop" fetchpriority="high">
+        </button>
+        <figcaption>Learning by doing, at Longhorn Racing Electric.</figcaption>
+      </figure>
+    </section>
+
+    <section class="work-section container" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Selected work · Fall 2026</p><h2 id="work-title">Engineering projects</h2></div>
+        <p>A few projects shaping my direction.</p>
+      </div>
+
+      <article class="featured-project">
+        <div class="feature-images">
+          <button class="image-button fixture-photo" type="button" data-image="assets/lhr-fixture.webp" data-caption="Longhorn Racing Electric · Fixture hardware and tube-location setup" aria-label="Enlarge chassis fixture workshop photograph">
+            <img src="assets/lhr-fixture.webp" alt="Custom black fixture bases supporting aluminum uprights and locating plates on a chassis jig table" width="1308" height="2100" loading="lazy">
+          </button>
+          <div class="detail-images">
+            <button class="image-button" type="button" data-image="assets/custom-base.webp" data-caption="My custom fixture-base geometry in SolidWorks" aria-label="Enlarge SolidWorks custom fixture-base model">
+              <img src="assets/custom-base.webp" alt="SolidWorks model of a tapered custom fixture base with a central extrusion socket and slotted mounting holes" width="852" height="778" loading="lazy">
+            </button>
+            <button class="image-button calculator-detail" type="button" data-image="assets/torsion-calculator.webp" data-caption="Python torsion-fixture calculator · Load, roll angle, and clearance checks" aria-label="Enlarge torsion-fixture calculator">
+              <img src="assets/torsion-calculator.webp" alt="Python calculator showing fixture-height inputs and predicted roll-angle and clearance checks" width="763" height="390" loading="lazy">
+            </button>
+          </div>
+        </div>
+        <div class="feature-copy">
+          <p class="project-type">Longhorn Racing Electric · Frame team</p>
+          <h3>Chassis Weld Fixture</h3>
+          <p>I designed and assembled the chassis jig, using a mate-driven SolidWorks model to define every frame-tube position. Custom bases, extrusion uprights, and locating plates support alignment to the CAD layout during ongoing chassis fit-up.</p>
+          <dl class="project-metrics">
+            <div><dt>100%</dt><dd>of tube positions defined in CAD</dd></div>
+            <div><dt>10 + 10</dt><dd>custom bases and table flushes</dd></div>
+            <div><dt>20–30%</dt><dd>less material in the new base geometry</dd></div>
+          </dl>
+          <h4 class="subproject-title">Torsional Rigidity Jig Calculator</h4>
+          <p class="project-note">I built a Python sizing model linking applied load, torque, predicted chassis twist, and beam deflection. It sizes stand heights and checks roll-angle and floor-clearance limits before physical testing.</p>
+          <p class="scope-note">The jig is assembled, and the vehicle chassis is in progress. I am supporting frame fit-up with tight-fitting fixture interfaces and CAD-defined tube locations.</p>
+          <p class="tools">SolidWorks · Python · Design for manufacturing</p>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project">
+          <button class="image-button project-visual chassis-visual" type="button" data-image="assets/chassis-frame.webp" data-caption="Independent Onshape chassis · 73 members, three CAD revisions" aria-label="Enlarge independent Onshape chassis design">
+            <img src="assets/chassis-frame.webp" width="474" height="190" alt="Isometric and side views of the triangulated tubular chassis I modeled in Onshape" loading="lazy">
+          </button>
+          <div class="project-body">
+            <p class="project-type">Parametric CAD · Independent project</p>
+            <h3>Custom Car Chassis</h3>
+            <p>I modeled a 73-member chassis in Onshape and worked through three revisions, moving from a ladder layout to a triangulated space frame. A 3D-sketch skeleton keeps connected members editable.</p>
+            <p class="takeaway">I extracted CAD mass and section properties to establish a baseline for frame weight and material volume.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual thermal-visual">
+            <img src="assets/thermal-clearance.svg" width="600" height="270" alt="Calculated clearance versus temperature: aluminum shaft and steel bore lose clearance as temperature rises; the reversed pairing gains clearance; steel and steel remain nearly constant" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-type">MATLAB · Materials & thermal design</p>
+            <h3>Thermal Fit Explorer</h3>
+            <p>I compared three shaft–housing material pairings and 36 initial clearances. Including ±2 μm part tolerances, a 28 μm aluminum/steel starting gap maintained at least 5 μm clearance over 20–100°C.</p>
+            <div class="project-bottom"><p class="takeaway">I screened initial gaps from 5–40 μm against a minimum-clearance requirement. The smallest passing candidates were 28 μm for aluminum/steel and 9 μm for the other two pairings.</p><a class="small-link" href="assets/thermal_fit_explorer.m" download>MATLAB code</a></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <button class="image-button project-visual mask-visual" type="button" data-image="assets/solar-shadow-mask.webp" data-caption="Korgel Group · Shadow mask for a new glass substrate" aria-label="Enlarge solar-cell shadow mask design">
+            <img src="assets/solar-shadow-mask.webp" width="1370" height="570" alt="Blue CAD model of a recessed shadow mask with two rows of gold-deposition apertures" loading="lazy">
+          </button>
+          <div class="project-body">
+            <p class="project-type">Korgel Group · Solar-cell research</p>
+            <h3>Solar-Cell Shadow Mask</h3>
+            <p>I designed a new shadow mask to fit 11 large and 11 small gold-deposition openings onto a small glass substrate. A recessed pocket and corner reliefs locate the glass within a 3D-printable part.</p>
+            <p class="takeaway">Learning alongside the design: observing substrate preparation and gold-contact deposition.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual materials-visual">
+            <img src="assets/material-tradeoffs.svg" width="600" height="270" alt="Weighted material scores across performance, balanced, and cost-focused scenarios: carbon composite leads the first two; fiberglass leads the cost-focused scenario" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-type">R · Computational material selection</p>
+            <h3>Wind Turbine Blade Material Selection</h3>
+            <p>I compared aluminum, fiberglass, and carbon composite using specific stiffness, normalized properties, and weighted scoring. Carbon led the performance and balanced scenarios; fiberglass led when cost mattered most.</p>
+            <div class="project-bottom"><p class="takeaway">Carbon composite scored 0.90 for performance and 0.85 for balance; fiberglass scored 0.67 when cost was prioritized. Fatigue and cost are simplified screening indicators.</p><a class="small-link" href="https://github.com/advaitnaireng/wind-turbine-material-selection" target="_blank" rel="noopener">R project on GitHub</a></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="foundation-project">
+        <button class="image-button" type="button" data-image="assets/ctc-load-path.webp" data-caption="CE 301 Teaching Center · Governing-column load path" aria-label="Enlarge CE 301 load-path drawing">
+          <img src="assets/ctc-frame.webp" width="1307" height="800" alt="Structural frame model of the CE 301 teaching center" loading="lazy">
+        </button>
+        <div><p class="project-type">CE 301 · Engineering foundations</p><h3>Civil Engineering Teaching Center</h3><p>I integrated AutoCAD layouts with a 26 × 27.5 ft column grid for a 49,486 ft² teaching center, exceeding the required area by 31% while preserving a heritage oak. A 715 ft² tributary area produced the governing 298-kip column load. Compression and Euler-buckling checks (K = 0.5) led to a 16 × 16 in. column with a 2.14 safety factor against a 2.0 requirement.</p></div>
+      </article>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div><p class="eyebrow">Where I'm headed</p><h2 id="about-title">Toward mechanical engineering.</h2></div>
+        <div class="about-copy">
+          <p>The work I enjoy most starts with a physical question: how should a part locate, carry load, or respond to a change in temperature? Designing fixtures at Longhorn Racing has brought those questions into focus.</p>
+          <p>I'm pursuing an internal transfer to UT Austin's Walker Department of Mechanical Engineering to build stronger foundations in mechanics, materials, and machine design.</p>
+          <p class="learning-note">Alongside CAD and analysis, I'm learning manufacturing through 3D printing and introductory TIG welding, with approximately two hours of welding practice so far.</p>
+          <p class="campus-note"><strong>Learning & involvement:</strong> MATLAB Onramp, November 2026. Member of the American Society of Mechanical Engineers and Longhorn Racing Electric since September 2026.</p>
+          <p class="campus-note"><strong>Tools:</strong> SolidWorks, Onshape, AutoCAD, MATLAB, Python, R, and Excel.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container site-footer">
+    <div><a class="wordmark" href="#main">Advait Nair<span>.</span></a><p>Engineering student · Austin, Texas</p></div>
+    <div class="footer-links"><a href="mailto:advaitnair.work@gmail.com">Email</a><a href="https://linkedin.com/in/advaitnair10" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/advaitnaireng" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+
+  <dialog id="image-dialog" aria-labelledby="dialog-caption">
+    <div class="dialog-header"><p id="dialog-caption"></p><button class="dialog-close" type="button" autofocus>Close</button></div>
+    <img id="dialog-image" alt="">
+  </dialog>
+</body>
+</html>
